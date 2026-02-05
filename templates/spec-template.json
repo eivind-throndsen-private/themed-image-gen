@@ -1,0 +1,15 @@
+{
+  "name": "my-project-name",
+  "images": [
+    {
+      "id": "image-01",
+      "title": "Descriptive Title",
+      "prompt": "Semantic content description (what to show, not how to show it)"
+    },
+    {
+      "id": "image-02",
+      "title": "Another Image",
+      "prompt": "Another content description"
+    }
+  ]
+}

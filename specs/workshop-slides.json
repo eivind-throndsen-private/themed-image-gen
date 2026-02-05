@@ -1,0 +1,41 @@
+{
+  "name": "ai-workshop-slides",
+  "images": [
+    {
+      "id": "slide-01-unknown-territory",
+      "title": "We're In Unknown Territory",
+      "prompt": "Explorer figure holding compass, standing at edge of foggy landscape with unclear path ahead, sense of frontier and exploration",
+      "aspect_ratio": "1:1"
+    },
+    {
+      "id": "slide-02-double-loop-learning",
+      "title": "Double Loop Learning",
+      "prompt": "Infographic illustration with a 1:1 aspect ratio, presented in a professional, minimal Nordic design aesthetic with a background featuring pale oak wood grain textures and soft, diffused lighting that casts gentle, realistic shadows. The composition is cleanly divided into two side-by-side rectangular panels bordered by thin oak frames. The left panel is titled at the top in bold, modern sans-serif font: SINGLE-LOOP LEARNING. Below the title is a subtitle: Maintaining the status quo. The central visual is a stylized, clean analog wall thermostat set to 20°C, showing a current reading of 18°C. A thick, smooth circular arrow loop originates from the thermostat, points to a stylized heater icon, and curves back to the thermostat sensor. This loop is clearly labeled with bold text: ADJUST ACTIONS (FIX ERROR). The overall feel is contained and mechanical. The right panel is titled at the top in matching bold font: DOUBLE-LOOP LEARNING. Below the title is a subtitle: Transforming underlying strategies. It shows the same thermostat visual setup. The inner ADJUST ACTIONS loop exists but is visually secondary. A second, much larger, prominent arcing arrow loop originates from the output, bypasses the action loop entirely, and points directly back to the thermostat's main setting dial and internal mechanism. This large outer loop is richly labeled in bold text: QUESTION GOALS, ASSUMPTIONS & NORMS. Near where this arrow hits the dial, additional text reads: REDEFINE THE STANDARD. A small stylized icon of a gear inside a thought bubble is next to this label. All text throughout the infographic is a clean, dark charcoal color, perfectly spelled, bold, and highly legible modern sans-serif. In the bottom right corner of the entire composition, resting on the oak texture, is a tiny, subtly rendered brown leather briefcase with a small, silver enamel pin in the shape of a snowflake attached to its flap.",
+      "aspect_ratio": "1:1"
+    },
+    {
+      "id": "slide-03-context-windows",
+      "title": "Context Windows Explained",
+      "prompt": "Visual representation of expanding containers representing different AI context window sizes, showing Three containers side-by-side showing relative capacity: Small container labeled 'ChatGPT Fast (96k words)', medium container labeled 'ChatGPT Pro/Thinking (147k words)', and large container labeled 'Gemini Pro (630-840k words)', with capacity indicators, infographic style",
+      "aspect_ratio": "1:1"
+    },
+    {
+      "id": "slide-04-markdown-superiority",
+      "title": "Why Markdown Beats Everything",
+      "aspect_ratio": "1:1",
+      "prompt": "Side-by-side visual comparison in modular card format, no headings on cards. Left card: a cluttered document with messy formatting, appearing very heavy (like a sheaf of papers), Microsoft Word and Adobe PDF logos overlaid in the middle of the document; a barbell underneath. Right card: a stylized markdown document, clean organized, recognizable markdown text. A feather underneath. Barbell and feather should be approximately same size. Lots of negative space, clear hierarchy, thin-line icons.  High legibility, professional compliance vibe without heaviness. Generate simple sample markdown before rendering."
+    },
+    {
+      "id": "slide-05-grounding",
+      "title": "Grounding Your Queries",
+      "prompt": "Anchor icon connected to document icon with solid chain (representing grounding) versus floating balloon icon (representing ungrounded), clean metaphorical illustration showing stability vs uncertainty",
+      "aspect_ratio": "1:1"
+    },
+    {
+      "id": "slide-06-double-loop-learning",
+      "title": "Double Loop Learning",
+      "prompt": "Infographic illustration with a 1:1 aspect ratio. The composition is cleanly divided into two side-by-side rectangular panels bordered by frames. The left panel is titled at the top: SINGLE-LOOP LEARNING. Below the title is a subtitle: Maintaining the status quo. The central visual is a stylized, analog wall thermostat set to 20°C, showing a current reading of 18°C. A thick, smooth circular arrow loop originates from the thermostat, points to a stylized heater icon, and curves back to the thermostat sensor. This loop is clearly labeled with bold text: ADJUST ACTIONS (FIX ERROR). The right panel is titled at the top in matching bold font: DOUBLE-LOOP LEARNING. Below the title is a subtitle: Transforming underlying strategies. It shows the same thermostat visual setup. The inner ADJUST ACTIONS loop exists but is visually secondary. A second, much larger, prominent arcing arrow loop originates from the output, bypasses the action loop entirely, and points directly back to the thermostat's main setting dial and internal mechanism. This large outer loop is labeled: QUESTION GOALS, ASSUMPTIONS & NORMS. Near where this arrow hits the dial, additional text reads: REDEFINE THE STANDARD. A small stylized icon of a gear inside a thought bubble is next to this label. All text throughout the infographic is a clean, dark charcoal color, perfectly spelled, bold, and highly legible font.",
+      "aspect_ratio": "1:1"
+    }
+  ]
+}
